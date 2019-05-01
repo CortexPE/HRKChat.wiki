@@ -1,4 +1,4 @@
-# Placeholder naming standards:
+## General requirements:
  - AA-zz 0-9, underscores accepted
  - Characters before the dots should be at least 1+ in length
  - Last characters after the last dot should be 3+ characters
