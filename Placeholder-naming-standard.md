@@ -20,7 +20,7 @@
  - ab.a.abc
  - hrk.displayName
  - 1337.h4xx0r.pro
- - __yo__.hello.there
+ - \_\_yo\_\_.hello.there
  - pluginName.placeholderName
  - plugin_name.placeholder_name
 
