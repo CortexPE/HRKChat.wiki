@@ -1,0 +1,32 @@
+# Placeholder naming standards:
+ - AA-zz 0-9, underscores accepted
+ - Characters before the dots should be at least 1+ in length
+ - Last characters after the last dot should be 3+ characters
+ - Should follow a name-space-like pattern
+   - pluginName.placeholderName
+   - pluginName.something.something
+   - pluginName.something.something1234
+
+## Ideal Name Examples:
+ - prisons.playerLevel
+ - rankPoints.totalPoints
+ - factions.playerFaction.position
+ - factions.playerFaction.name
+ - xDuels.player.elo
+ - xDuels.player.KDR
+
+## Valid Name Examples:
+ - abc.abc.abc
+ - ab.a.abc
+ - hrk.displayName
+ - 1337.h4xx0r.pro
+ - __yo__.hello.there
+ - pluginName.placeholderName
+ - plugin_name.placeholder_name
+
+## Invalid:
+ - < non alphanumeric characters >
+ - a.b.c
+ - hey
+ - sup.b
+ - ..f
