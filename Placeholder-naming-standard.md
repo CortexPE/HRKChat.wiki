@@ -1,5 +1,5 @@
 ## General requirements:
- - AA-zz 0-9, underscores accepted
+ - AA-zz 0-9, dash & underscores are accepted
  - Characters before the dots should be at least 1+ in length
  - Last characters after the last dot should be 3+ characters
  - Should follow a name-space-like pattern
@@ -21,6 +21,7 @@
  - hrk.displayName
  - 1337.h4xx0r.pro
  - \_\_yo\_\_.hello.there
+ - annoyed.face.--.--
  - pluginName.placeholderName
  - plugin_name.placeholder_name
 
