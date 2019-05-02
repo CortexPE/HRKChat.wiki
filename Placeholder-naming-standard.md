@@ -1,7 +1,7 @@
 ## General requirements:
  - AA-zz 0-9, dash & underscores are accepted
- - Characters before the dots should be at least 1+ in length
- - Last characters after the last dot should be 3+ characters
+ - Characters before / between the dots should be at least 1 in length
+ - First few characters before the first dot should be 2+ characters
  - Should follow a name-space-like pattern
    - pluginName.placeholderName
    - pluginName.something.something
@@ -16,6 +16,8 @@
  - xDuels.player.KDR
 
 ## Valid Name Examples:
+ - abc.d
+ - abc.d.e
  - abc.abc.abc
  - ab.a.abc
  - hrk.displayName
@@ -29,5 +31,4 @@
  - < non alphanumeric characters >
  - a.b.c
  - hey
- - sup.b
  - ..f
